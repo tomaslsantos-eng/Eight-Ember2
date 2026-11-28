@@ -1,0 +1,44 @@
+:root {
+  --bg: #120F14;
+  --surface: #1B1722;
+  --ink: #FFF4DE;
+  --muted: #A9A0AE;
+  --gold: #FFD84A;
+  --bronze: #C8A054;
+  --ember: #FF7A28;
+  --blood: #C81E34;
+  --ward: #3AC8FF;
+  --gloom: #0B090E;
+  --bad: #FF3D55;
+  --line: #3E3648;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+canvas#c {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--bg);
+  cursor: default;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Eighth Ember — Ato I",
+  "description": "RPG tático de grelha 8x8 e parry rítmico em estética Pixel-3D gótica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
